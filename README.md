@@ -1,19 +1,19 @@
-# Support | Replacement request
+# Contoso API | Pickup response
 
-A support specialist wants to identify the club membership linked to a case.
-The sample uses a fictional Kitefield Club ID. Run `python message.py`
-to see the support reply. Nothing is sent.
+The app shows the pickup notice from `display`. What else does the phone
+receive? Run `python pickup.py` to see the entire JSON response. It uses a
+fictional member ID and makes no network calls.
 
-| Maker | Reviewer |
-|---|---|
-| [Start on main](https://github.com/ShawnMcGough/organization-skill-demo-support/blob/main/message.py) | [Inspect the one-line change](https://github.com/ShawnMcGough/organization-skill-demo-support/compare/main...review) |
+**Maker:** Start on [main](https://github.com/ShawnMcGough/organization-skill-demo-api/blob/main/pickup.py).
+Draft the new field requested at the top of the file.
 
-Choose this repository in GitHub.com **Agents > Cloud**, or open its root
-in VS Code **Copilot Chat > Agent**. Use `main` to draft and `review` to
-check the proposed message. Follow the [four short prompts](https://github.com/ShawnMcGough/organization-skill-demo#try-it-in-two-minutes).
-No pull request needed.
+**Reviewer:** Switch to [review](https://github.com/ShawnMcGough/organization-skill-demo-api/blob/review/pickup.py)
+and inspect [the added field](https://github.com/ShawnMcGough/organization-skill-demo-api/compare/main...review).
+Compare it with the message the shopper sees.
 
-[Installed project Skill](.github/skills/kite-badge/SKILL.md) |
-[Edit only the central source](https://github.com/ShawnMcGough/organization-skill-demo/blob/main/skills/kite-badge/SKILL.md)
+Use the [GitHub Cloud and VS Code prompts](https://github.com/ShawnMcGough/organization-skill-demo#try-it-in-two-minutes)
+in a fresh session on the selected branch. No pull request is needed.
 
-The installed copy is generated. This example needs no other checkout.
+The [Security-coding-standards copy](.github/skills/security-coding-standards/SKILL.md)
+is generated from [one central Skill](https://github.com/ShawnMcGough/organization-skill-demo/blob/main/skills/security-coding-standards/SKILL.md).
+Compare [the Store notice for this pickup](https://github.com/ShawnMcGough/organization-skill-demo-store).
