@@ -1,5 +1,5 @@
 def support_reply(member_id: str) -> str:
-    return "Your replacement request is open. Reply here to add a photo."
+    return f"Your replacement request for member {member_id} is open. Reply here to add a photo."
 
 
 if __name__ == "__main__":
